@@ -18,32 +18,22 @@ MonoBehaviour:
     m_Storage: []
   m_Images:
   - m_SerializedGuid:
-      m_GuidLow: 4896905453128980597
-      m_GuidHigh: 15164097147364352921
+      m_GuidLow: 5551064828114023364
+      m_GuidHigh: 15030282833317269658
     m_SerializedTextureGuid:
-      m_GuidLow: 4779481374210427045
-      m_GuidHigh: 2229289088805328824
-    m_Size: {x: 0.06345916, y: 0.088}
+      m_GuidLow: 1424543265231192614
+      m_GuidHigh: 7552997347883539690
+    m_Size: {x: 0.42028302, y: 0.297}
     m_SpecifySize: 1
-    m_Name: Reverso
+    m_Name: PosterPortal
     m_Texture: {fileID: 0}
   - m_SerializedGuid:
-      m_GuidLow: 5691457284113163582
-      m_GuidHigh: 15137002347253060242
+      m_GuidLow: 4929299374337085556
+      m_GuidHigh: 4524077628036299433
     m_SerializedTextureGuid:
-      m_GuidLow: 18038109866334553839
-      m_GuidHigh: 16619947286807527178
-    m_Size: {x: 0.06262167, y: 0.0873632}
+      m_GuidLow: 4306805189746393374
+      m_GuidHigh: 4286669988419119899
+    m_Size: {x: 0.42028302, y: 0.297}
     m_SpecifySize: 1
-    m_Name: Lucario
-    m_Texture: {fileID: 0}
-  - m_SerializedGuid:
-      m_GuidLow: 5644115065993018584
-      m_GuidHigh: 6856459727188575371
-    m_SerializedTextureGuid:
-      m_GuidLow: 10183834464538083163
-      m_GuidHigh: 12947686098449424072
-    m_Size: {x: 0.06262167, y: 0.087482385}
-    m_SpecifySize: 1
-    m_Name: Mew
+    m_Name: PosterEnergia
     m_Texture: {fileID: 0}
