@@ -31,6 +31,136 @@ Transform:
   m_Children: []
   m_Father: {fileID: 4936632381686222294}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &4686771914680471059
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 239520162710876454}
+  - component: {fileID: 3594141643691215601}
+  - component: {fileID: 6661942939617810087}
+  - component: {fileID: 3109655696466346038}
+  - component: {fileID: 5031361321375546818}
+  m_Layer: 6
+  m_Name: Nucleo
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &239520162710876454
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4686771914680471059}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 1.39, z: -0.431}
+  m_LocalScale: {x: 0.5, y: 0.5, z: 0.5}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4936632381686222294}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!33 &3594141643691215601
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4686771914680471059}
+  m_Mesh: {fileID: 10207, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!23 &6661942939617810087
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4686771914680471059}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 152c8d4a21be03242b54a9fc6ba19c05, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!135 &3109655696466346038
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4686771914680471059}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &5031361321375546818
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4686771914680471059}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b59a21770fa6b14c9066fd5e1334372, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PortalCore
+  vidaMaxima: 30
+  modeloNucleo: {fileID: 4686771914680471059}
+  colisionador: {fileID: 3109655696466346038}
+  efectoImpacto: {fileID: 0}
+  efectoDestruccion: {fileID: 0}
 --- !u!1001 &4830332167376890429
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -113,10 +243,51 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: e6f91a9d0f6cf784297cf0cdbb2752cb, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1847426152298849623}
-    m_AddedComponents: []
+    - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: e6f91a9d0f6cf784297cf0cdbb2752cb, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 239520162710876454}
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: e6f91a9d0f6cf784297cf0cdbb2752cb, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7571787356793887589}
   m_SourcePrefab: {fileID: 100100000, guid: e6f91a9d0f6cf784297cf0cdbb2752cb, type: 3}
 --- !u!4 &4936632381686222294 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: e6f91a9d0f6cf784297cf0cdbb2752cb, type: 3}
   m_PrefabInstance: {fileID: 4830332167376890429}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &5749302675303389036 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: e6f91a9d0f6cf784297cf0cdbb2752cb, type: 3}
+  m_PrefabInstance: {fileID: 4830332167376890429}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &7571787356793887589
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5749302675303389036}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1aa713c63859dbe4fab2e7993c4deb8b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemySpawner
+  prefabsEnemigos:
+  - {fileID: 5848653381378010180, guid: 9de0cda8d74ebb841a7facfe1ccbb0fe, type: 3}
+  - {fileID: 832570225768464733, guid: 128c711c98cd0a54795e10c716528bfb, type: 3}
+  - {fileID: 2941097619705241980, guid: 2e7ba4d5d8cd64140b620fdb1ab620c2, type: 3}
+  puntoSalida: {fileID: 1847426152298849623}
+  pausaEntreOleadas: 3
+  oleadas:
+  - cantidad: 5
+    intervalo: 3
+    multiplicadorVelocidad: 1
+  - cantidad: 8
+    intervalo: 2.5
+    multiplicadorVelocidad: 1.2
+  - cantidad: 12
+    intervalo: 2
+    multiplicadorVelocidad: 1.4
+  nucleo: {fileID: 5031361321375546818}
+  intervaloRefuerzos: 4
