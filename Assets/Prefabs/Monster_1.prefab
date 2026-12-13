@@ -10,15 +10,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: fce816b2a8f77684e84219b902b4774a, type: 3}
       propertyPath: m_LocalScale.x
-      value: 0.1
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: fce816b2a8f77684e84219b902b4774a, type: 3}
       propertyPath: m_LocalScale.y
-      value: 0.1
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: fce816b2a8f77684e84219b902b4774a, type: 3}
       propertyPath: m_LocalScale.z
-      value: 0.1
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: fce816b2a8f77684e84219b902b4774a, type: 3}
       propertyPath: m_LocalPosition.x
@@ -116,11 +116,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a66e715c3dbc32142aaa49e7a1f31da2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Enemy
-  vida: 2
-  velocidad: 0.35
-  distanciaAtaque: 0.6
+  vida: 1
+  velocidad: 0.15
+  distanciaAtaque: 0.25
   danio: 1
-  intervaloAtaque: 1.5
+  intervaloAtaque: 2
   puntos: 10
   animator: {fileID: 0}
   efectoImpacto: {fileID: 0}

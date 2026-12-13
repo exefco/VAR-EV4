@@ -41,15 +41,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: 40d068d1ae6c1154f8b6f28d901fa177, type: 3}
       propertyPath: m_LocalScale.x
-      value: 0.1
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 40d068d1ae6c1154f8b6f28d901fa177, type: 3}
       propertyPath: m_LocalScale.y
-      value: 0.1
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 40d068d1ae6c1154f8b6f28d901fa177, type: 3}
       propertyPath: m_LocalScale.z
-      value: 0.1
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 40d068d1ae6c1154f8b6f28d901fa177, type: 3}
       propertyPath: m_LocalPosition.x
@@ -65,7 +65,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 40d068d1ae6c1154f8b6f28d901fa177, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 40d068d1ae6c1154f8b6f28d901fa177, type: 3}
       propertyPath: m_LocalRotation.x
@@ -73,7 +73,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 40d068d1ae6c1154f8b6f28d901fa177, type: 3}
       propertyPath: m_LocalRotation.y
-      value: -1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 40d068d1ae6c1154f8b6f28d901fa177, type: 3}
       propertyPath: m_LocalRotation.z
@@ -85,7 +85,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 40d068d1ae6c1154f8b6f28d901fa177, type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
-      value: -180
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 40d068d1ae6c1154f8b6f28d901fa177, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
@@ -167,11 +167,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a66e715c3dbc32142aaa49e7a1f31da2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Enemy
-  vida: 5
-  velocidad: 0.35
-  distanciaAtaque: 0.6
-  danio: 25
-  intervaloAtaque: 1.5
+  vida: 4
+  velocidad: 0.15
+  distanciaAtaque: 0.25
+  danio: 1
+  intervaloAtaque: 5
   puntos: 30
   animator: {fileID: 0}
   efectoImpacto: {fileID: 0}

@@ -22,15 +22,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 21167cc1114c1844bb5ef20161c8a75d, type: 3}
       propertyPath: m_LocalScale.x
-      value: 0.1
+      value: 0.03
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 21167cc1114c1844bb5ef20161c8a75d, type: 3}
       propertyPath: m_LocalScale.y
-      value: 0.1
+      value: 0.03
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 21167cc1114c1844bb5ef20161c8a75d, type: 3}
       propertyPath: m_LocalScale.z
-      value: 0.1
+      value: 0.03
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 21167cc1114c1844bb5ef20161c8a75d, type: 3}
       propertyPath: m_LocalPosition.x
@@ -435,15 +435,15 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b3a91767a1721d14997bf8407017e86d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemyZigZag
-  vida: 3
-  velocidad: 0.5
-  distanciaAtaque: 0.6
+  vida: 2
+  velocidad: 0.15
+  distanciaAtaque: 0.25
   danio: 1
-  intervaloAtaque: 1.5
+  intervaloAtaque: 2
   puntos: 20
   animator: {fileID: 0}
   efectoImpacto: {fileID: 0}
   efectoMuerte: {fileID: 0}
-  amplitud: 0.4
-  frecuencia: 2.5
-  amplitudVertical: 0.12
+  amplitud: 0.2
+  frecuencia: 1
+  amplitudVertical: 0.6

@@ -114,14 +114,13 @@ public class GameManager : MonoBehaviour
         if (Jugando) Terminar(true);
     }
 
-    private void Terminar(bool gano)
-    {
-        Estado = gano ? GameState.Victoria : GameState.Derrota;
-        if (hud != null) hud.SetActive(false);
-        if (panelVictoria != null) panelVictoria.SetActive(gano);
-        if (panelDerrota != null) panelDerrota.SetActive(!gano);
-        MostrarNucleo(0f);
-        Mensaje(gano ? "¡Brecha cerrada!" : "La brecha te superó");
+    private void Terminar(bool gano){
+    Estado = gano ? GameState.Victoria : GameState.Derrota;
+    if (hud != null) hud.SetActive(false);
+    if (panelVictoria != null) panelVictoria.SetActive(gano);
+    if (panelDerrota != null) panelDerrota.SetActive(!gano);
+    MostrarNucleo(0f);
+    Mensaje(gano ? "¡Brecha cerrada!" : "La brecha te superó");
     }
 
     public void Reiniciar()                              // botón Reiniciar

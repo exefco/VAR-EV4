@@ -156,7 +156,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2b59a21770fa6b14c9066fd5e1334372, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PortalCore
-  vidaMaxima: 30
+  vidaMaxima: 10
   modeloNucleo: {fileID: 4686771914680471059}
   colisionador: {fileID: 3109655696466346038}
   efectoImpacto: {fileID: 0}
@@ -280,14 +280,14 @@ MonoBehaviour:
   puntoSalida: {fileID: 1847426152298849623}
   pausaEntreOleadas: 3
   oleadas:
-  - cantidad: 5
-    intervalo: 3
+  - cantidad: 2
+    intervalo: 5
     multiplicadorVelocidad: 1
-  - cantidad: 8
-    intervalo: 2.5
+  - cantidad: 3
+    intervalo: 5
     multiplicadorVelocidad: 1.2
-  - cantidad: 12
-    intervalo: 2
+  - cantidad: 5
+    intervalo: 4
     multiplicadorVelocidad: 1.4
   nucleo: {fileID: 5031361321375546818}
   intervaloRefuerzos: 4
